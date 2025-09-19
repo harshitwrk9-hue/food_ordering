@@ -1,0 +1,58 @@
+{
+  "menuItems": [
+    {
+      "id": 1,
+      "name": "Veggie Burger",
+      "description": "Delicious veggie patty with fresh vegetables",
+      "price": 120,
+      "category": "lunch",
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Classic Pizza",
+      "description": "Traditional cheese pizza with tomato sauce",
+      "price": 250,
+      "category": "dinner",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Fruit Smoothie",
+      "description": "Fresh blended fruits with yogurt",
+      "price": 80,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1504450758481-7338eba7524a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Pancakes",
+      "description": "Fluffy pancakes with maple syrup",
+      "price": 100,
+      "category": "breakfast",
+      "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Grilled Sandwich",
+      "description": "Cheese and vegetable grilled sandwich",
+      "price": 140,
+      "category": "lunch",
+      "image": "https://images.unsplash.com/photo-1592845345121-9766a27c3e16?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Chocolate Milkshake",
+      "description": "Rich and creamy chocolate milkshake",
+      "price": 90,
+      "category": "beverages",
+      "image": "https://images.unsplash.com/photo-1581092920910-61943d9b6078?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "available": true
+    }
+  ]
+}
